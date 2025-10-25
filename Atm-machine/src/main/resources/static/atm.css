@@ -1,0 +1,82 @@
+/* General Page Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* Container */
+.container {
+  width: 400px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  padding: 30px;
+  text-align: center;
+}
+
+/* Header */
+h1 {
+  color: #0072ff;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* Card Section */
+.card {
+  background: #f7f7f7;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+/* Input Fields */
+input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Buttons */
+button {
+  background: #0072ff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin: 5px;
+}
+
+button:hover {
+  background: #005fcc;
+}
+
+/* Logout Button */
+.logout {
+  background: #ff5252;
+}
+
+.logout:hover {
+  background: #d63031;
+}
+
+/* Result Section */
+#result {
+  margin-top: 15px;
+  text-align: left;
+  background: #eaf4ff;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #333;
+}
